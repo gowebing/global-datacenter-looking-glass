@@ -1,2 +1,31 @@
-# global-datacenter-looking-glass
-Open-source Looking Glass directory, Test IPs, and latency benchmarks for global dedicated servers.
+# Global Datacenter Looking Glass & Network Benchmarks
+
+An open directory of Test IPs, latency estimates, routing tests, and hardware benchmarks for dedicated server locations worldwide.
+
+Maintained by [Gowebing](https://www.gowebing.com/) (GOWEBING LTD, UK).
+
+## Global Node Summary
+
+| Region | Test IP | Est. Latency (US West) | Est. Latency (Asia) | Network Highlights | Benchmark & Details |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **India** | `103.19.248.1` | ~220 ms | ~45 ms (SG) | South Asia & Middle East peering | [India Guide](regions/india-dedicated-server.md) · [Product Page](https://www.gowebing.com/india-dedicated-server) |
+
+## Quick Testing
+
+Use `ping` or `mtr` from your terminal to inspect packet loss and routing to any listed test IP:
+
+```bash
+ping -c 10 <TEST_IP>
+mtr -rwzc 50 <TEST_IP>
+```
+
+## FAQ
+
+### What is this repository for?
+This repository provides transparent Test IPs, baseline latency data, and routing benchmark guides for global dedicated server locations maintained by Gowebing.
+
+### How do I verify routing from my own region?
+Run `ping` or `mtr` against any Test IP listed in the table above, or check the detailed region guide under the `regions/` directory.
+
+### Where can I view full server configurations and pricing?
+Each region guide links directly to the corresponding product page on [gowebing.com](https://www.gowebing.com/) with up-to-date hardware specifications, bandwidth options, and SLA details.
