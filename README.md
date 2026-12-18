@@ -9,6 +9,7 @@ Maintained by [Gowebing](https://www.gowebing.com/) (GOWEBING LTD, UK).
 | Region | Test IP | Est. Latency (US West) | Est. Latency (Asia) | Network Highlights | Benchmark & Details |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **India** | `103.19.248.1` | ~220 ms | ~45 ms (SG) | South Asia & Middle East peering | [India Guide](regions/india-dedicated-server.md) · [Product Page](https://www.gowebing.com/india-dedicated-server) |
+| **South Korea** | `112.196.222.1` | ~120–148 ms | ~3.8–9.1 ms (Seoul) | Seoul direct peering; strong East Asia routing | [Korea Guide](regions/korea-dedicated-server.md) · [Product Page](https://www.gowebing.com/korea-dedicated-server) |
 
 ## Quick Testing
 
