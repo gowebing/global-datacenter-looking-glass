@@ -10,7 +10,7 @@ Maintained by [Gowebing](https://www.gowebing.com/) (GOWEBING LTD, UK).
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **India** | `103.19.248.1` | ~220 ms | ~45 ms (SG) | South Asia & Middle East peering | [India Guide](regions/india-dedicated-server.md) · [Product Page](https://www.gowebing.com/india-dedicated-server) |
 | **South Korea** | `112.196.222.1` | ~120–148 ms | ~3.8–9.1 ms (Seoul) | Seoul direct peering; strong East Asia routing | [Korea Guide](regions/korea-dedicated-server.md) · [Product Page](https://www.gowebing.com/korea-dedicated-server) |
-
+| **Israel** | `147.78.2.77` | ~187.8 ms (LA) | ~166.4 ms (IN) / ~191.6 ms (SG) | Tel Aviv (AS35758); Lumen / Partner / Bezeq peering | [Israel Guide](regions/israel-dedicated-server.md) · [Product Page](https://www.gowebing.com/israel-dedicated-server) |
 ## Quick Testing
 
 Use `ping` or `mtr` from your terminal to inspect packet loss and routing to any listed test IP:
