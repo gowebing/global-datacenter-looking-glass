@@ -12,6 +12,7 @@ Maintained by [Gowebing](https://www.gowebing.com/) (GOWEBING LTD, UK).
 | **South Korea** | `112.196.222.1` | ~120–148 ms | ~3.8–9.1 ms (Seoul) | Seoul direct peering; strong East Asia routing | [Korea Guide](regions/korea-dedicated-server.md) · [Product Page](https://www.gowebing.com/korea-dedicated-server) |
 | **Israel** | `147.78.2.77` | ~187.8 ms (LA) | ~166.4 ms (IN) / ~191.6 ms (SG) | Tel Aviv (AS35758); Lumen / Partner / Bezeq peering | [Israel Guide](regions/israel-dedicated-server.md) · [Product Page](https://www.gowebing.com/israel-dedicated-server) |
 | **Singapore** | `118.201.56.26` | ~246.5 ms (LA) | ~3.7 ms (SG) / ~70.0 ms (JP) | Singapore (AS3758); Singtel / StarHub / M1 peering | [Singapore Guide](regions/singapore-dedicated-server.md) · [Product Page](https://www.gowebing.com/singapore-dedicated-server) |
+| **Hong Kong** | `218.250.128.1` | ~150.7 ms (LA) | ~38.9 ms (SG) / ~52.0 ms (JP) | Hong Kong (AS4760); PCCW Global / Lumen / Cogent peering | [Hong Kong Guide](regions/hongkong-dedicated-server.md) · [Product Page](https://www.gowebing.com/hongkong-dedicated-server) |
 
 ## Quick Testing
 
