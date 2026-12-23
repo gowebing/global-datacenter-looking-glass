@@ -1,96 +1,98 @@
-# Hong Kong Dedicated Server & Global Ping Benchmark
+# Pakistan Dedicated Server & Global Ping Benchmark
 
-Real-world network routing, Test IP, global latency measurements, and deployment notes for dedicated servers hosted in Hong Kong, China.
+Real-world network routing, Test IP, global latency measurements, and deployment notes for dedicated servers hosted in Pakistan.
 
 Maintained by [Gowebing](https://www.gowebing.com/) (GOWEBING LTD, UK). Measurements collected with the public [Globalping](https://globalping.io/) probe network on **Dec 23, 2026** (3 packets per hop, 16 probes per target).
 
-> **Test IP note:**&#8203; All benchmark targets are IP addresses of Hong Kong, China's three largest domestic telecom operators by announced IPv4 space — **HKT / PCCW** (`218.250.128.1`, AS4760, Netvigator gateway), **HKBN** (`203.80.96.8`, AS9269, `ns1.hkbn.net`) and **HGC Global Communications** (`218.189.128.1`, AS9304). Each address is live and ICMP-responsive, geolocated in Hong Kong, and its origin ASN was verified via [RIPEstat prefix-overview](https://stat.ripe.net/data/prefix-overview/data.json?resource=218.250.128.1) and ipinfo before running 16-probe Globalping MTR traces. Gowebing's Hong Kong dedicated server page does not publish its own Test IP, so these three local carrier IPs are used as the reference for domestic routing and international reachability. Please keep diagnostic probes polite.
+> **Test IP note:**&#8203; All benchmark targets are IP addresses of Pakistan's largest domestic telecom operators — **PTCL** (`59.103.225.37`, AS17557, Karachi), **Zong / CMPak** (`111.119.182.1`, AS59257, Karachi) and **Telenor Pakistan** (`37.111.135.10`, AS24499, Lahore). Each address is live and ICMP-responsive, geolocated in Pakistan, and its origin ASN was verified via [RIPEstat prefix-overview](https://stat.ripe.net/data/prefix-overview/data.json?resource=59.103.225.37) and ipinfo before running 16-probe Globalping MTR traces. Jazz / Mobilink (AS45669) was excluded because its announced ranges do not respond to ICMP. Gowebing's Pakistan dedicated server page does not publish its own Test IP, so these three local carrier IPs are used as the reference for domestic routing and international reachability. Please keep diagnostic probes polite.
 
 ## Node Overview
 
 | Parameter | Details |
 | :--- | :--- |
-| **Country / Region** | Hong Kong, China (Kowloon Bay; Hong Kong Metro Data Center, 9 Wang Kwong Road, Kowloon Bay, Kowloon) |
-| **Test IP (IPv4)**&#8203; | HKT `218.250.128.1` (AS4760) · HKBN `203.80.96.8` (AS9269) · HGC `218.189.128.1` (AS9304) |
-| **Details & Pricing** | [Gowebing Hong Kong Dedicated Server](https://www.gowebing.com/hongkong-dedicated-server) |
-| **Upstream / Peering** | Multiple carriers and local Internet exchanges (HKIX) with low-latency connectivity to mainland China and Asia-Pacific; 25 IX peering points and 36 PoPs across the Gowebing network, 5.5 Tbps available capacity. Measured domestic carriers: HKT (AS4760) / PCCW Global (AS3491), HKBN (AS9269), HGC (AS9304), with observed transit Lumen (AS3356), Cogent (AS174), Arelion (AS1299), NTT (AS2914), Tata (AS6453), Telstra Global (AS4637) and GTT (AS3257) |
-| **Port / Bandwidth** | 5 Mbps committed bandwidth per published Hong Kong plan (upgradeable); Dell / Supermicro enterprise hardware with Intel Xeon / AMD EPYC CPUs, DDR4/DDR5 memory and SSD / U.2 / NVMe storage |
-| **DDoS Protection** | Optional edge DDoS mitigation on every Hong Kong server; customer-portal firewall rules and null-route controls; free firewall & intrusion detection system |
-| **Routing / SLA** | 100% network and power uptime SLA (99.99% data center uptime SLA); dual independent city power feeds, N+1 UPS, standby diesel generators, cold aisle containment, VESDA and FM200 fire suppression; dedicated IPMI / iKVM access |
+| **Country / Region** | Pakistan (Islamabad–Rawalpindi border; Sky47 Karakoram-01, Silicon Village, Capital Smart City) |
+| **Test IP (IPv4)**&#8203; | PTCL `59.103.225.37` (AS17557) · Zong / CMPak `111.119.182.1` (AS59257) · Telenor Pakistan `37.111.135.10` (AS24499) |
+| **Details & Pricing** | [Gowebing Pakistan Dedicated Server](https://www.gowebing.com/pakistan-dedicated-server) |
+| **Upstream / Peering** | Carrier-neutral facility supported by Wateen Telecom's national high-capacity fiber backbone, enabling multi-carrier access; 25 IX peering points and 36 PoPs across the Gowebing network, 5.5 Tbps available capacity. Measured domestic carriers: PTCL (AS17557), Zong / CMPak (AS59257), Telenor Pakistan (AS24499), with observed transit Lumen (AS3356), Arelion (AS1299), Cogent (AS174), Hurricane Electric (AS6939), Zayo (AS6461) and Singtel (AS7473) |
+| **Port / Bandwidth** | 100 Mbps committed bandwidth per published Pakistan plan ($379–$849/month); Dell / Supermicro enterprise hardware with Intel Xeon / AMD Ryzen & EPYC CPUs, up to 128 GB RAM and 1 TB SATA storage |
+| **DDoS Protection** | Firewall & Intrusion Detection System included; customer-portal IP management, null routing and private networking (no published DDoS mitigation capacity) |
+| **Routing / SLA** | 100% network and power uptime SLA; 8.5 MW purpose-built Tier III (Design) facility with N+1 power redundancy, cold-plate liquid cooling for 35–65 kW+ racks, ISO 27001-aligned biometric access and 24/7 surveillance; dedicated IPMI / iKVM access |
 | **Benchmark Source** | Globalping MTR network (Dec 23, 2026; 16 global probes, 3 packets/hop, 3 domestic carrier IPs) |
 
 ## Typical Latency Measurements
 
-Measured via Globalping MTR probes on **Dec 23, 2026** (3 packets per hop; values reflect probe snapshots, not SLA guarantees). Main table shows HKT `218.250.128.1` (AS4760): all 16 probes reached the target with 0.0% end-target loss; median latency ~175.2 ms, min ~38.9 ms (Singapore), max ~355.7 ms (Johannesburg).
+Measured via Globalping MTR probes on **Dec 23, 2026** (3 packets per hop; values reflect probe snapshots, not SLA guarantees). Main table shows PTCL `59.103.225.37` (AS17557): all 16 probes reached the target with 0.0% end-target loss; median latency ~186.7 ms, min ~91.3 ms (Singapore), max ~362.3 ms (Johannesburg).
 
 | Source Region | Probe Location | Est. Latency (Avg) | Hops | End-Target Loss | Routing Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Asia** | Singapore, SG (AS8888) | ~38.9 ms | 16 | 0.0% | via Global Secure Layer (AS7578) |
-| **Asia** | Tokyo, JP (AS3258) | ~52.0 ms | 14 | 0.0% | via SoftBank (AS17676) / PCCW Global (AS3491) / Gateway Communications (AS31713) |
-| **Asia** | Mumbai, IN (AS31898) | ~92.5 ms | 9 | 0.0% | via Bharti Airtel (AS9498) / PCCW Global (AS3491) / Gateway Communications (AS31713) |
-| **Oceania** | Sydney, AU (AS142064) | ~130.3 ms | 14 | 0.0% | via Global Secure Layer (AS7578) |
-| **Oceania** | Sydney, AU (AS31898) | ~150.6 ms | 9 | 0.0% | via Cogent (AS174) / PCCW Global (AS3491) / Gateway Communications (AS31713) |
-| **North America** | Los Angeles, US (AS36352) | ~150.7 ms | 11 | 0.0% | via HostWinds (AS54290) / Arelion (AS1299) / PCCW Global (AS3491) |
-| **Oceania** | Auckland, NZ (AS61138) | ~154.3 ms | 15 | 0.0% | via Megaport (AS49915) / Global Secure Layer (AS7578) |
-| **North America** | San Jose, US (AS31898) | ~158.2 ms | 8 | 0.0% | via Lumen (AS3356) / PCCW Global (AS3491) / Gateway Communications (AS31713) |
-| **Europe** | Frankfurt, DE (AS31898) | ~192.3 ms | 9 | 0.0% | via Lumen (AS3356) / PCCW Global (AS3491) / Gateway Communications (AS31713) |
-| **Europe** | Falkenstein, DE (AS24940) | ~210.7 ms | 14 | 0.0% | via Lumen (AS3356) / PCCW Global (AS3491) / Gateway Communications (AS31713) |
-| **Europe** | Nuremberg, DE (AS24940) | ~216.6 ms | 16 | 0.0% | via Lumen (AS3356) / PCCW Global (AS3491) / Gateway Communications (AS31713) |
-| **North America** | Buffalo, US (AS36352) | ~231.4 ms | 12 | 0.0% | via Arelion (AS1299) / PCCW Global (AS3491) / Gateway Communications (AS31713) |
-| **Europe** | Helsinki, FI (AS24940) | ~291.6 ms | 14 | 0.0% | via Lumen (AS3356) / PCCW Global (AS3491) / Gateway Communications (AS31713) |
-| **Africa** | Lagos, NG (AS214354) | ~306.3 ms | 12 | 0.0% | via Workonline (AS37271) / Cogent (AS174) / PCCW Global (AS3491) |
-| **Africa** | Cape Town, ZA (AS37053) | ~353.7 ms | 13 | 0.0% | via Telkom SA (AS5713) / PCCW Global (AS3491) / Gateway Communications (AS31713) |
-| **Africa** | Johannesburg, ZA (AS37153) | ~355.7 ms | 13 | 0.0% | via AfricaINX (AS37179) / BICS (AS6774) / PCCW Global (AS3491) |
+| **Asia** | Singapore, SG (AS16276) | ~91.3 ms | 19 | 0.0% | Direct / unlabeled hops |
+| **Europe** | Frankfurt, DE (AS31898) | ~114.6 ms | 10 | 0.0% | via Lumen (AS3356) |
+| **Europe** | Nuremberg, DE (AS197540) | ~130.8 ms | 11 | 0.0% | via Anexia (AS47147) / Arelion (AS1299) |
+| **Europe** | Falkenstein, DE (AS24940) | ~134.1 ms | 14 | 0.0% | Direct / unlabeled hops |
+| **Europe** | Helsinki, FI (AS24940) | ~151.5 ms | 11 | 0.0% | Direct / unlabeled hops |
+| **Africa** | Cairo, EG (AS136907) | ~152.8 ms | 16 | 0.0% | via Cogent (AS174) |
+| **Asia** | Tokyo, JP (AS3258) | ~155.9 ms | 16 | 0.0% | via Hurricane Electric (AS6939) |
+| **Oceania** | Sydney, AU (AS142064) | ~182.0 ms | 16 | 0.0% | via Global Secure Layer (AS7578) |
+| **Oceania** | Sydney, AU (AS31898) | ~191.4 ms | 17 | 0.0% | via Vocus (AS4826) |
+| **Asia** | Kuala Lumpur, MY (AS4788) | ~197.0 ms | 13 | 0.0% | via Hurricane Electric (AS6939) |
+| **North America** | Buffalo, US (AS36352) | ~209.6 ms | 14 | 0.0% | via Arelion (AS1299) |
+| **North America** | Houston, US (AS399646) | ~220.5 ms | 16 | 0.0% | via Cogent (AS174) |
+| **Oceania** | Auckland, NZ (AS61138) | ~221.2 ms | 18 | 0.0% | via Megaport (AS49915) / Global Secure Layer (AS7578) |
+| **North America** | Los Angeles, US (AS36352) | ~245.4 ms | 17 | 0.0% | via Arelion (AS1299) |
+| **Africa** | Lagos, NG (AS214354) | ~349.5 ms | 25 | 0.0% | via Workonline (AS37271) / Zayo (AS6461) / Singtel (AS7473) |
+| **Africa** | Johannesburg, ZA (AS37153) | ~362.3 ms | 18 | 0.0% | via AfricaINX (AS37179) |
 
 ### Key Routing Observations
-* **Asia-Pacific & Oceania**: Nearest probe in Singapore sees **~38.9 ms** via xTom (AS8888) / Global Secure Layer (AS7578) → HKT (AS4760); Tokyo ~52.0 ms via SoftBank (AS17676) / PCCW Global (AS3491) and Mumbai ~92.5 ms via Bharti Airtel (AS9498) / PCCW Global (AS3491); Sydney and Auckland sit at **~130–154 ms**.
-* **Europe**: Probes observe **~192–292 ms** RTT, mainly via **Lumen (AS3356)**&#8203; → **PCCW Global (AS3491)**&#8203; → **Gateway Communications (AS31713)**&#8203; → **HKT (AS4760)**&#8203;.
-* **North America & Africa**: North America sees **~151–231 ms** via Arelion (AS1299), Lumen (AS3356), Cogent (AS174) and PCCW Global (AS3491); Africa is **~306–356 ms** via Cogent (AS174), Orange (AS5511), Tata (AS6453) and BICS (AS6774) → PCCW Global (AS3491) → HKT (AS4760).
-* **Loss Interpretation**: All 16 probes to HKT `218.250.128.1` recorded 0.0% target loss, as did the HKBN and HGC runs (16 and 16 valid probe traces respectively). Any `(waiting for reply)` intermediate hop typically reflects ICMP rate limiting; re-test with `mtr -rwzc 50` before drawing conclusions.
+* **Asia-Pacific & Oceania**: Nearest probe in Singapore sees **~91.3 ms** via OVH (AS16276) → PTCL (AS17557); Tokyo ~155.9 ms via Hurricane Electric (AS6939), Kuala Lumpur ~197.0 ms via Hurricane Electric (AS6939); Sydney and Auckland sit at **~182–221 ms**.
+* **Europe**: Probes observe **~115–152 ms** RTT, mainly via **Lumen (AS3356)**&#8203;, **Arelion (AS1299)**&#8203; and **Hetzner direct (AS24940)**&#8203; → **PTCL (AS17557)**&#8203; — notably lower than many other South Asian locations.
+* **North America & Africa**: North America sees **~210–245 ms** via Arelion (AS1299) and Cogent (AS174); Africa ranges **~153–362 ms**, with Cairo ~152.8 ms via Cogent (AS174) and Lagos / Johannesburg ~350–362 ms via Workonline (AS37271), Zayo (AS6461), Singtel (AS7473) and BICS (AS6774).
+* **Loss Interpretation**: All 16 probes to PTCL `59.103.225.37` recorded 0.0% target loss, as did the Zong and Telenor runs (15 and 16 complete traces to the target respectively; one Johannesburg Zong trace stopped at an intermediate hop). Any `(waiting for reply)` intermediate hop typically reflects ICMP rate limiting; re-test with `mtr -rwzc 50` before drawing conclusions.
 
-## Cross-Check Against Hong Kong's Major Telecom IPs
+## Cross-Check Against Pakistan's Major Telecom IPs
 
 Same Globalping run (3 packets/hop, Dec 23, 2026) comparing the three domestic carriers as a routing sanity check:
 
-| Source Region | Probe Location | HKT `218.250.128.1` (AS4760) | HKBN `203.80.96.8` (AS9269) | HGC `218.189.128.1` (AS9304) |
+| Source Region | Probe Location | PTCL `59.103.225.37` (AS17557) | Zong `111.119.182.1` (AS59257) | Telenor `37.111.135.10` (AS24499) |
 | :--- | :--- | :--- | :--- | :--- |
-| Asia | Tokyo, JP (AS3258) | ~52.0 ms | ~56.7 ms | ~56.1 ms |
-| Oceania | Sydney, AU (AS142064) | ~130.3 ms | ~124.9 ms | ~140.3 ms |
-| Oceania | Sydney, AU (AS31898) | ~150.6 ms | ~123.9 ms | ~142.9 ms |
-| North America | Los Angeles, US (AS36352) | ~150.7 ms | ~147.8 ms | ~173.8 ms |
-| Oceania | Auckland, NZ (AS61138) | ~154.3 ms | ~149.6 ms | ~150.5 ms |
-| Europe | Frankfurt, DE (AS31898) | ~192.3 ms | ~268.4 ms | ~182.8 ms |
-| Europe | Falkenstein, DE (AS24940) | ~210.7 ms | ~204.0 ms | ~190.7 ms |
-| North America | Buffalo, US (AS36352) | ~231.4 ms | ~194.3 ms | ~218.3 ms |
-| Europe | Helsinki, FI (AS24940) | ~291.6 ms | ~218.2 ms | ~213.1 ms |
-| Africa | Lagos, NG (AS214354) | ~306.3 ms | ~292.4 ms | ~295.8 ms |
+| Europe | Frankfurt, DE (AS31898) | ~114.6 ms | ~123.6 ms | ~129.4 ms |
+| Europe | Nuremberg, DE (AS197540) | ~130.8 ms | ~112.6 ms | ~147.8 ms |
+| Europe | Falkenstein, DE (AS24940) | ~134.1 ms | ~134.8 ms | ~140.9 ms |
+| Europe | Helsinki, FI (AS24940) | ~151.5 ms | ~148.3 ms | ~165.8 ms |
+| Africa | Cairo, EG (AS136907) | ~152.8 ms | ~140.8 ms | ~168.3 ms |
+| Asia | Tokyo, JP (AS3258) | ~155.9 ms | ~161.8 ms | ~188.0 ms |
+| Oceania | Sydney, AU (AS142064) | ~182.0 ms | ~263.3 ms | ~197.6 ms |
+| Oceania | Sydney, AU (AS31898) | ~191.4 ms | ~272.4 ms | ~205.4 ms |
+| North America | Buffalo, US (AS36352) | ~209.6 ms | ~191.5 ms | ~213.1 ms |
+| Oceania | Auckland, NZ (AS61138) | ~221.2 ms | ~298.4 ms | ~203.0 ms |
+| North America | Los Angeles, US (AS36352) | ~245.4 ms | ~256.0 ms | ~256.8 ms |
+| Africa | Lagos, NG (AS214354) | ~349.5 ms | ~237.2 ms | ~245.3 ms |
 
-Median across all 16 probes per carrier: **HKT ~175.2 ms**, HKBN ~186.7 ms, HGC ~186.8 ms (10 probes shared by all three runs). These are three distinct domestic carrier networks — use the comparison as a routing sanity check and always test from your own user locations.
+Median across complete traces per carrier (16 / 15 / 16 respectively, 12 probes shared by all three runs): **PTCL ~186.7 ms**, Zong ~161.8 ms, Telenor ~192.8 ms. These are three distinct domestic carrier networks — use the comparison as a routing sanity check and always test from your own user locations.
 
 ## Quick Test Commands
 
 ```bash
-# HKT / PCCW (AS4760)
-ping -c 10 218.250.128.1
-mtr -rwzc 50 218.250.128.1
+# PTCL (AS17557)
+ping -c 10 59.103.225.37
+mtr -rwzc 50 59.103.225.37
 
-# HKBN (AS9269)
-ping -c 10 203.80.96.8
-mtr -rwzc 50 203.80.96.8
+# Zong / CMPak (AS59257)
+ping -c 10 111.119.182.1
+mtr -rwzc 50 111.119.182.1
 
-# HGC Global Communications (AS9304)
-ping -c 10 218.189.128.1
-mtr -rwzc 50 218.189.128.1
+# Telenor Pakistan (AS24499)
+ping -c 10 37.111.135.10
+mtr -rwzc 50 37.111.135.10
 
 # Globalping from World
-globalping mtr 218.250.128.1 from World --limit 16
+globalping mtr 59.103.225.37 from World --limit 16
 ```
 
 Windows equivalents:
 
 ```powershell
-ping -n 10 218.250.128.1
-tracert -d 218.250.128.1
+ping -n 10 59.103.225.37
+tracert -d 59.103.225.37
 ```
 
 Reproduce via Globalping REST API:
@@ -98,40 +100,40 @@ Reproduce via Globalping REST API:
 ```bash
 curl -s -X POST https://api.globalping.io/v1/measurements \
   -H 'Content-Type: application/json' \
-  -d '{"type":"mtr","target":"218.250.128.1","locations":[{"continent":"EU"},{"continent":"AS"},{"continent":"NA"},{"continent":"OC"},{"continent":"AF"}],"limit":16,"measurementOptions":{"packets":3}}'
+  -d '{"type":"mtr","target":"59.103.225.37","locations":[{"continent":"EU"},{"continent":"AS"},{"continent":"NA"},{"continent":"OC"},{"continent":"AF"}],"limit":16,"measurementOptions":{"packets":3}}'
 ```
 
 ## Sample MTR Snapshots (Globalping, Dec 23, 2026)
 
 ```text
-# Singapore, SG (AS8888) -> 218.250.128.1 | Avg: 38.9 ms | Hops: 16 | Loss: 0.0%
-13. AS7578 po4.hk-eqxhk1-cr2.globalsecurelayer.com (206.148.24.186)     0.0%    0   3 49.8   15.4  11.2
-14. AS???  36.255.56.15 (36.255.56.15)                                 33.3%    1   2 38.6    0.0   0.0
-16. AS4760 n218250128001.netvigator.com (218.250.128.1)                 0.0%    0   3 38.9    0.1   0.1
+# Singapore, SG (AS16276) -> 59.103.225.37 | Avg: 91.3 ms | Hops: 19 | Loss: 0.0%
+12. AS???   17557.sgw.equinix.com (27.111.228.83)            0.0%    0   3  94.7    0.3   0.3
+15. AS17557 rwp44.pie.net.pk (221.120.242.109)               0.0%    0   3 108.2    0.5   0.6
+19. AS17557 59.103.225.37 (59.103.225.37)                    0.0%    0   3  91.3    0.1   0.1
 
-# Tokyo, JP (AS3258) -> 218.250.128.1 | Avg: 52.0 ms | Hops: 14 | Loss: 0.0%
-11. AS3491 31713 Bundle-Ether46.br06.hkg05.as3491.net (63.218.214.90)    0.0%    0   3   51.6    0.1   0.1
-12. AS3491 31713 hkt.hu0-1-0-1.br04.hkg05.as3491.net (63.218.145.242)    0.0%    0   3   51.9    0.1   0.1
-14. AS4760       n218250128001.netvigator.com (218.250.128.1)            0.0%    0   3   52.0    0.0   0.0
+# Frankfurt, DE (AS31898) -> 59.103.225.37 | Avg: 114.6 ms | Hops: 10 | Loss: 0.0%
+ 5. AS3356  213.19.210.238 (213.19.210.238)                     0.0%    0   3 114.2    0.0   0.0
+ 6. AS17557 rwp44.pie.net.pk (221.120.242.105)                  0.0%    0   3 114.7    0.1   0.1
+10. AS17557 59.103.225.37 (59.103.225.37)                       0.0%    0   3 114.6    0.3   0.2
 
-# Frankfurt, DE (AS31898) -> 218.250.128.1 | Avg: 192.3 ms | Hops: 9 | Loss: 0.0%
-6. AS3491 31713 TenGE0-0-1-0.br04.hkg05.as3491.net (63.218.214.130)     0.0%    0   3 172.5    0.3   0.2
-7. AS3491 31713 hkt.hu0-1-0-1.br04.hkg05.as3491.net (63.218.145.242)    0.0%    0   3 183.6    0.0   0.0
-9. AS4760       n218250128001.netvigator.com (218.250.128.1)            0.0%    0   3 192.3    0.1   0.1
+# Tokyo, JP (AS3258) -> 59.103.225.37 | Avg: 155.9 ms | Hops: 16 | Loss: 0.0%
+11. AS6939  pakistan-telecommunication-co-ltd.e0-26.switch1.sin1.he.net (65.49.109.214)    0.0%    0   3 162.7    0.1   0.1
+12. AS17557 rwp44.pie.net.pk (221.120.242.105)                                             0.0%    0   3 156.2    0.4   0.4
+16. AS17557 59.103.225.37 (59.103.225.37)                                                  0.0%    0   3 155.9    0.2   0.1
 
-# Los Angeles, US (AS36352) -> 218.250.128.1 | Avg: 150.7 ms | Hops: 11 | Loss: 0.0%
- 5. AS1299       lax-bb1-link.ip.twelve99.net (62.115.112.238)           0.0%    0   3   1.0    0.1   0.2
- 9. AS3491 31713 hkt.hu0-1-0-1.br04.hkg05.as3491.net (63.218.145.242)    0.0%    0   3 144.1    0.1   0.1
-11. AS4760       n218250128001.netvigator.com (218.250.128.1)            0.0%    0   3 150.7    0.1   0.1
+# Los Angeles, US (AS36352) -> 59.103.225.37 | Avg: 245.4 ms | Hops: 17 | Loss: 0.0%
+12. AS1299  pakistantelecom-ic-359760.ip.twelve99-cust.net (62.115.165.17)   33.3%    1   2 254.6    0.1   0.1
+13. AS17557 rwp44.pie.net.pk (221.120.242.105)                                0.0%    0   3 256.7    1.4   0.8
+17. AS17557 59.103.225.37 (59.103.225.37)                                     0.0%    0   3 245.4    0.1   0.1
 ```
 
 ## FAQ
 
-### Who is a Hong Kong dedicated server best suited for?
-Ideal for businesses targeting users in Hong Kong, China, Guangdong / the Greater Bay Area and the wider Asia-Pacific region, workloads requiring local data residency, and latency-sensitive services (fintech, gaming, e-commerce, streaming relays) that benefit from HKIX peering and low-latency mainland China connectivity (~39–154 ms across Asian and Oceania probes to HKT's domestic network).
+### Who is a Pakistan dedicated server best suited for?
+Ideal for businesses targeting users in Pakistan and South Asia, workloads requiring Pakistani data residency, and latency-sensitive services (fintech, local e-commerce, media delivery, gaming relays) that benefit from multi-carrier domestic access (~91–221 ms across Asian and Oceania probes to PTCL's domestic network, and ~115–152 ms from Europe).
 
 ### How should I interpret intermediate timeouts or low-sample ICMP loss?
-Intermediate `(waiting for reply)` hops and single-packet drops (such as 33.3% out of 3 ICMP packets) commonly reflect router ICMP rate limiting or filtering rather than an outage. Always run a longer test (`mtr -rwzc 50 218.250.128.1`) from your actual target network before ordering.
+Intermediate `(waiting for reply)` hops and single-packet drops (such as 33.3% out of 3 ICMP packets) commonly reflect router ICMP rate limiting or filtering rather than an outage. Always run a longer test (`mtr -rwzc 50 59.103.225.37`) from your actual target network before ordering.
 
 ### Where can I check current hardware specs, pricing, and availability?
-Visit the official [Gowebing Hong Kong Dedicated Server page](https://www.gowebing.com/hongkong-dedicated-server) for current configurations, pricing, OS options, IPMI access, and custom hardware builds.
+Visit the official [Gowebing Pakistan Dedicated Server page](https://www.gowebing.com/pakistan-dedicated-server) for current configurations, pricing, OS options, IPMI access, and custom hardware builds.
