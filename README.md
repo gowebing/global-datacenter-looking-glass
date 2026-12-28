@@ -26,6 +26,8 @@ Maintained by [Gowebing](https://www.gowebing.com/) (GOWEBING LTD, UK).
 | **Macao, China** | `202.175.3.8` | ~244.7 ms (LA) | ~30.0 ms (Taipei) / ~42.0 ms (Singapore) | Macao (AS4609); CTM / MTel peering | [Macao Guide](regions/macao-dedicated-server.md) · [Product Page](https://www.gowebing.com/macao-dedicated-server) |
 | **United Arab Emirates** | `31.219.177.1` | ~192.0 ms (LA) | ~79.1 ms (Singapore) / ~87.7 ms (Kuala Lumpur) | Dubai (AS8966); e& / Etisalat / du peering | [United Arab Emirates Guide](regions/united-arab-emirates-dedicated-server.md) · [Product Page](https://www.gowebing.com/emirates-dedicated-server) |
 | **Philippines** | `112.202.160.1` | ~140.2 ms (LA) | ~28.9 ms (Singapore) / ~39.3 ms (Taipei) | Manila (AS9299); PLDT / Globe peering | [Philippines Guide](regions/philippines-dedicated-server.md) · [Product Page](https://www.gowebing.com/philippines-dedicated-server) |
+| **Saudi Arabia** | `176.44.0.1` | ~232.5 ms (LA) | ~87.0 ms (Falkenstein) / ~89.2 ms (Frankfurt) | Riyadh (AS25019); stc / Mobily peering | [Saudi Arabia Guide](regions/saudi-arabia-dedicated-server.md) · [Product Page](https://www.gowebing.com/saudiarabia-dedicated-server) |
+
 ## Quick Testing
 
 Use `ping` or `mtr` from your terminal to inspect packet loss and routing to any listed test IP:
