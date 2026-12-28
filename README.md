@@ -16,6 +16,8 @@ Maintained by [Gowebing](https://www.gowebing.com/) (GOWEBING LTD, UK).
 | **Pakistan** | `59.103.225.37` | ~245.4 ms (LA) | ~91.3 ms (SG) / ~155.9 ms (JP) | Islamabad (AS17557); PTCL / Zong / Telenor peering | [Pakistan Guide](regions/pakistan-dedicated-server.md) · [Product Page](https://www.gowebing.com/pakistan-dedicated-server) |
 | **Vietnam** | `171.244.232.16` | ~201.0 ms (LA) | ~49.5 ms (SG) / ~64.2 ms (JP) | Hanoi (AS7552); Viettel / VNPT / MobiFone peering | [Vietnam Guide](regions/vietnam-dedicated-server.md) · [Product Page](https://www.gowebing.com/vietnam-dedicated-server) |
 | **Indonesia** | `203.130.196.1` | ~239.2 ms (LA) | ~14.7 ms (SG) / ~87.9 ms (JP) | Jakarta (AS7713); Telkom / Indosat / XL Axiata peering | [Indonesia Guide](regions/indonesia-dedicated-server.md) · [Product Page](https://www.gowebing.com/indonesia-dedicated-server) |
+| **Japan** | `202.34.90.254` | ~109.0 ms (LA) | ~6.2 ms (Tokyo) / ~105.2 ms (Sydney) | Tokyo (AS4713); NTT OCN / KDDI / SoftBank peering | [Japan Guide](regions/japan-dedicated-server.md) · [Product Page](https://www.gowebing.com/japan-dedicated-server) |
+
 ## Quick Testing
 
 Use `ping` or `mtr` from your terminal to inspect packet loss and routing to any listed test IP:
