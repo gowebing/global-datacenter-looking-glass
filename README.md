@@ -17,6 +17,7 @@ Maintained by [Gowebing](https://www.gowebing.com/) (GOWEBING LTD, UK).
 | **Vietnam** | `171.244.232.16` | ~201.0 ms (LA) | ~49.5 ms (SG) / ~64.2 ms (JP) | Hanoi (AS7552); Viettel / VNPT / MobiFone peering | [Vietnam Guide](regions/vietnam-dedicated-server.md) · [Product Page](https://www.gowebing.com/vietnam-dedicated-server) |
 | **Indonesia** | `203.130.196.1` | ~239.2 ms (LA) | ~14.7 ms (SG) / ~87.9 ms (JP) | Jakarta (AS7713); Telkom / Indosat / XL Axiata peering | [Indonesia Guide](regions/indonesia-dedicated-server.md) · [Product Page](https://www.gowebing.com/indonesia-dedicated-server) |
 | **Japan** | `202.34.90.254` | ~109.0 ms (LA) | ~6.2 ms (Tokyo) / ~105.2 ms (Sydney) | Tokyo (AS4713); NTT OCN / KDDI / SoftBank peering | [Japan Guide](regions/japan-dedicated-server.md) · [Product Page](https://www.gowebing.com/japan-dedicated-server) |
+| **Turkey** | `88.224.0.1` | ~193.0 ms (LA) | ~51.1 ms (Frankfurt) / ~89.9 ms (Cairo) | Ankara (AS9121); Turk Telekom / Turkcell / Vodafone peering | [Turkey Guide](regions/turkey-dedicated-server.md) · [Product Page](https://www.gowebing.com/turkey-dedicated-server) |
 
 ## Quick Testing
 
