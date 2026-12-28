@@ -21,6 +21,7 @@ Maintained by [Gowebing](https://www.gowebing.com/) (GOWEBING LTD, UK).
 | **Myanmar** | `203.215.62.1` | ~221.9 ms (LA) | ~53.7 ms (Singapore) / ~58.0 ms (Kuala Lumpur) | Yangon (AS45558); MPT / U9 / Mytel peering | [Myanmar Guide](regions/myanmar-dedicated-server.md) · [Product Page](https://www.gowebing.com/myanmar-dedicated-server) |
 | **Malaysia** | `202.188.3.1` | ~301.7 ms (LA) | ~11.3 ms (Kuala Lumpur) / ~16.1 ms (Singapore) | Kuala Lumpur (AS4788); TM / Maxis peering | [Malaysia Guide](regions/malaysia-dedicated-server.md) · [Product Page](https://www.gowebing.com/malaysia-dedicated-server) |
 | **Taiwan, China** | `168.95.1.1` | ~139.4 ms (LA) | ~2.0 ms (Taipei) / ~32.2 ms (Tokyo) | Taipei (AS3462); Chunghwa Telecom / Taiwan Mobile peering | [Taiwan Guide](regions/taiwan-dedicated-server.md) · [Product Page](https://www.gowebing.com/taiwan-dedicated-server) |
+| **Iran** | `2.182.253.245` | ~219.3 ms (LA) | ~77.5 ms (Frankfurt) / ~96.3 ms (Helsinki) | Tehran (AS58224); TCI / MCCI peering | [Iran Guide](regions/iran-dedicated-server.md) · [Product Page](https://www.gowebing.com/iran-dedicated-server) |
 
 ## Quick Testing
 
