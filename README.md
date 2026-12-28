@@ -19,7 +19,7 @@ Maintained by [Gowebing](https://www.gowebing.com/) (GOWEBING LTD, UK).
 | **Japan** | `202.34.90.254` | ~109.0 ms (LA) | ~6.2 ms (Tokyo) / ~105.2 ms (Sydney) | Tokyo (AS4713); NTT OCN / KDDI / SoftBank peering | [Japan Guide](regions/japan-dedicated-server.md) · [Product Page](https://www.gowebing.com/japan-dedicated-server) |
 | **Turkey** | `88.224.0.1` | ~193.0 ms (LA) | ~51.1 ms (Frankfurt) / ~89.9 ms (Cairo) | Ankara (AS9121); Turk Telekom / Turkcell / Vodafone peering | [Turkey Guide](regions/turkey-dedicated-server.md) · [Product Page](https://www.gowebing.com/turkey-dedicated-server) |
 | **Myanmar** | `203.215.62.1` | ~221.9 ms (LA) | ~53.7 ms (Singapore) / ~58.0 ms (Kuala Lumpur) | Yangon (AS45558); MPT / U9 / Mytel peering | [Myanmar Guide](regions/myanmar-dedicated-server.md) · [Product Page](https://www.gowebing.com/myanmar-dedicated-server) |
-
+| **Malaysia** | `202.188.3.1` | ~301.7 ms (LA) | ~11.3 ms (Kuala Lumpur) / ~16.1 ms (Singapore) | Kuala Lumpur (AS4788); TM / Maxis peering | [Malaysia Guide](regions/malaysia-dedicated-server.md) · [Product Page](https://www.gowebing.com/malaysia-dedicated-server) |
 ## Quick Testing
 
 Use `ping` or `mtr` from your terminal to inspect packet loss and routing to any listed test IP:
