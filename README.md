@@ -23,6 +23,7 @@ Maintained by [Gowebing](https://www.gowebing.com/) (GOWEBING LTD, UK).
 | **Taiwan, China** | `168.95.1.1` | ~139.4 ms (LA) | ~2.0 ms (Taipei) / ~32.2 ms (Tokyo) | Taipei (AS3462); Chunghwa Telecom / Taiwan Mobile peering | [Taiwan Guide](regions/taiwan-dedicated-server.md) · [Product Page](https://www.gowebing.com/taiwan-dedicated-server) |
 | **Iran** | `2.182.253.245` | ~219.3 ms (LA) | ~77.5 ms (Frankfurt) / ~96.3 ms (Helsinki) | Tehran (AS58224); TCI / MCCI peering | [Iran Guide](regions/iran-dedicated-server.md) · [Product Page](https://www.gowebing.com/iran-dedicated-server) |
 | **Cambodia** | `175.100.72.1` | ~182.0 ms (LA) | ~43.8 ms (Singapore) / ~70.6 ms (Kuala Lumpur) | Phnom Penh (AS38623); Metfone / Smart Axiata peering | [Cambodia Guide](regions/cambodia-dedicated-server.md) · [Product Page](https://www.gowebing.com/cambodia-dedicated-server) |
+| **Macao, China** | `202.175.3.8` | ~244.7 ms (LA) | ~30.0 ms (Taipei) / ~42.0 ms (Singapore) | Macao (AS4609); CTM / MTel peering | [Macao Guide](regions/macao-dedicated-server.md) · [Product Page](https://www.gowebing.com/macao-dedicated-server) |
 
 ## Quick Testing
 
