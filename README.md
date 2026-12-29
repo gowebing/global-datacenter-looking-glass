@@ -28,7 +28,7 @@ Maintained by [Gowebing](https://www.gowebing.com/) (GOWEBING LTD, UK).
 | **Philippines** | `112.202.160.1` | ~140.2 ms (LA) | ~28.9 ms (Singapore) / ~39.3 ms (Taipei) | Manila (AS9299); PLDT / Globe peering | [Philippines Guide](regions/philippines-dedicated-server.md) · [Product Page](https://www.gowebing.com/philippines-dedicated-server) |
 | **Saudi Arabia** | `176.44.0.1` | ~232.5 ms (LA) | ~87.0 ms (Falkenstein) / ~89.2 ms (Frankfurt) | Riyadh (AS25019); stc / Mobily peering | [Saudi Arabia Guide](regions/saudi-arabia-dedicated-server.md) · [Product Page](https://www.gowebing.com/saudiarabia-dedicated-server) |
 | **Thailand** | `49.228.5.1` | ~205.8 ms (LA) | ~37.1 ms (Singapore) / ~104.6 ms (Tokyo) | Bangkok (AS133481); AIS / True peering | [Thailand Guide](regions/thailand-dedicated-server.md) · [Product Page](https://www.gowebing.com/thailand-dedicated-server) |
-
+| **Canada** | `70.25.0.1` | ~60.0 ms (LA) | ~14.0 ms (Buffalo) / ~18.0 ms (Ashburn) | Toronto (AS577); Bell / Rogers peering | [Canada Guide](regions/canada-dedicated-server.md) · [Product Page](https://www.gowebing.com/canada-dedicated-server) |
 ## Quick Testing
 
 Use `ping` or `mtr` from your terminal to inspect packet loss and routing to any listed test IP:
