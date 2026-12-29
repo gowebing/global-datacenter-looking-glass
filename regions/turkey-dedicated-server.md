@@ -42,6 +42,7 @@ Measured via Globalping MTR probes on **Dec 28, 2026** (3 packets per hop; value
 | **Asia** | Tokyo, JP (AS3258) | ~319.0 ms | 14 | 0.0% | via IIJ (AS2497) |
 | **Oceania** | Auckland, NZ (AS61138) | ~319.6 ms | 12 | 0.0% | via Cogent (AS174) / Lumen (AS3356) |
 | **Mexico** | `189.240.64.1` | ~38.6 ms (LA) | ~38.6 ms (Los Angeles) / ~104.8 ms (Edmonton) | Mexico City (AS8151); Telmex / izzi peering | [Mexico Guide](regions/mexico-dedicated-server.md) · [Product Page](https://www.gowebing.com/mexico-dedicated-server) |
+| **Costa Rica** | `201.200.0.1` | ~91.8 ms (LA) | ~79.5 ms (Ashburn) / ~91.8 ms (Los Angeles) | San José (AS11830); ICE / Cable Tica peering | [Costa Rica Guide](regions/costa-rica-dedicated-server.md) · [Product Page](https://www.gowebing.com/rica-dedicated-server) |
 
 ### Key Routing Observations
 * **Europe & Middle East**: Nearest probe in Frankfurt sees **~51.1 ms** via Deutsche Telekom (AS3320) → Turk Telekom (AS9121); European probes span **~51–67 ms**, mainly via **Core-Backbone (AS201011) / Deutsche Telekom (AS3320)**&#8203;.
